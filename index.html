@@ -49,6 +49,7 @@
     ]
   }
   </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does Gold Coast Compliance do?", "acceptedAnswer": {"@type": "Answer", "text": "We help NYC property owners, landlords and businesses address FDNY, DOB, HPD, OATH and DSNY violations. We review the notice, coordinate the corrective work, and manage the filings and follow-up across all five boroughs."}}, {"@type": "Question", "name": "Do you work with property managers?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We work with building owners, landlords, property managers and businesses across all five boroughs."}}, {"@type": "Question", "name": "Which violations can you help with?", "acceptedAnswer": {"@type": "Answer", "text": "FDNY, DOB, HPD and DSNY violations and summonses, environmental and DEP summonses, and commercial kitchen hood and suppression issues. If you're not sure which agency your notice is from, send it over and we'll tell you."}}, {"@type": "Question", "name": "Can you help with my OATH hearing?", "acceptedAnswer": {"@type": "Answer", "text": "We help you get ready for it. We put together the proof that the condition was corrected and the paperwork the hearing needs, and we make sure you know the deadlines on your summons."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "The first consultation is free. After that, it depends on what was cited, the repair needed and how soon it's due. City penalties, contractor work and our fee are separate, and we'll show you each one."}}, {"@type": "Question", "name": "Can you guarantee a dismissal?", "acceptedAnswer": {"@type": "Answer", "text": "No. The agencies and OATH make those decisions. We can make sure the condition is corrected and the paperwork is complete."}}, {"@type": "Question", "name": "How do I reach you?", "acceptedAnswer": {"@type": "Answer", "text": "Call (516) 226-0483, email daniel@goldcoastcomp.com or send the form below. We're open 24 hours."}}]}</script>
   <script>document.documentElement.className="js"</script>
   <style>
     @font-face { font-family:'Cormorant Garamond'; font-style:normal; font-weight:700; font-display:swap; src:url('/assets/fonts/cormorant-garamond-latin-700-normal.woff2') format('woff2'); }
@@ -76,6 +77,14 @@
     html { scroll-behavior: smooth; }
     body { font-family: 'Barlow', sans-serif; background: var(--navy); color: var(--text); overflow-x: hidden; }
 
+    /* FAQ */
+    #faq { background: var(--navy-mid); }
+    .faq-list { max-width:860px; margin-top:36px; }
+    .faq-list details { border-bottom:1px solid var(--border); padding:18px 0; }
+    .faq-list summary { cursor:pointer; color:var(--white); font-family:'Barlow Condensed',sans-serif; font-size:1.2rem; font-weight:700; letter-spacing:0.02em; }
+    .faq-list summary:focus-visible { outline:2px solid var(--gold-light); outline-offset:3px; }
+    .faq-list p { color:var(--gray); font-size:0.97rem; line-height:1.75; margin-top:10px; }
+    .faq-list a { color:var(--gold-light); }
     /* NAV */
     nav {
       position: fixed; top: 0; left: 0; right: 0; z-index: 200;
@@ -476,16 +485,19 @@
       <svg class="svc-icon" viewBox="0 0 36 36" fill="none"><rect x="4" y="8" width="28" height="22" rx="2" stroke="#C9A030" stroke-width="1.5"/><path d="M12 8V6a2 2 0 014 0v2M20 8V6a2 2 0 014 0v2" stroke="#C9A030" stroke-width="1.5" stroke-linecap="round"/><path d="M9 18h18M9 23h12" stroke="#C9A030" stroke-width="1.5" stroke-linecap="round"/></svg>
       <div class="svc-agency">DOB</div><div class="svc-name">Dept. of Buildings</div>
       <p class="svc-desc">Building permit violations, stop-work orders, illegal construction, certificate of occupancy issues, structural complaints, and DOB summonses.</p>
+      <p class="svc-more"><a href="/dob-violation-removal/">DOB violation help</a></p>
     </div>
     <div class="svc-card reveal">
       <svg class="svc-icon" viewBox="0 0 36 36" fill="none"><path d="M6 30V12l12-8 12 8v18" stroke="#C9A030" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="13" y="20" width="10" height="10" stroke="#C9A030" stroke-width="1.5"/></svg>
       <div class="svc-agency">HPD</div><div class="svc-name">Housing Preservation &amp; Dev.</div>
       <p class="svc-desc">Housing maintenance violations, heat and hot water complaints, lead paint, rodent/pest issues, elevator violations, and HPD hazard class notices.</p>
+      <p class="svc-more"><a href="/hpd-violation-removal/">HPD violation help</a></p>
     </div>
     <div class="svc-card reveal">
       <svg class="svc-icon" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="12" r="8" stroke="#C9A030" stroke-width="1.5"/><path d="M10 28h16M13 32h10" stroke="#C9A030" stroke-width="1.5" stroke-linecap="round"/><path d="M18 20v8" stroke="#C9A030" stroke-width="1.5" stroke-linecap="round"/></svg>
       <div class="svc-agency">DSNY</div><div class="svc-name">Dept. of Sanitation</div>
       <p class="svc-desc">Trash placement, recycling non-compliance, littering summonses, containerization violations, and DSNY fines for commercial and residential properties.</p>
+      <p class="svc-more"><a href="/dsny-summons-help/">DSNY summons help</a></p>
     </div>
     <div class="svc-card reveal">
       <svg class="svc-icon" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="12" stroke="#C9A030" stroke-width="1.5"/><path d="M18 10v4M18 22v4M10 18h4M22 18h4" stroke="#C9A030" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -538,6 +550,21 @@
       <div class="why-item reveal"><div class="why-n">03</div><div class="why-text"><h3>End-to-End Service</h3><p>From paperwork to permit filings to hearing prep, we stay on it so you can focus on running your business.</p></div></div>
       <div class="why-item reveal"><div class="why-n">04</div><div class="why-text"><h3>Transparent Communication</h3><p>We keep you updated at every step. Clear, straightforward guidance — no surprises, no runaround.</p></div></div>
     </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <p class="section-label">FAQ</p>
+  <h2 class="section-title">Common Questions</h2>
+  <div class="faq-list">
+    <details><summary>What does Gold Coast Compliance do?</summary><p>We help NYC property owners, landlords and businesses address FDNY, DOB, HPD, OATH and DSNY violations. We review the notice, coordinate the corrective work, and manage the filings and follow-up across all five boroughs.</p></details>
+    <details><summary>Do you work with property managers?</summary><p>Yes. We work with building owners, landlords, property managers and businesses across all five boroughs.</p></details>
+    <details><summary>Which violations can you help with?</summary><p>FDNY, DOB, HPD and DSNY violations and summonses, environmental and DEP summonses, and commercial kitchen hood and suppression issues. If you&#x27;re not sure which agency your notice is from, send it over and we&#x27;ll tell you. See <a href="/fdny-violation-removal/">FDNY</a>, <a href="/dob-violation-removal/">DOB</a>, <a href="/hpd-violation-removal/">HPD</a>, <a href="/dsny-summons-help/">DSNY</a> and <a href="/commercial-kitchen-compliance/">commercial kitchens</a>.</p></details>
+    <details><summary>Can you help with my OATH hearing?</summary><p>We help you get ready for it. We put together the proof that the condition was corrected and the paperwork the hearing needs, and we make sure you know the deadlines on your summons.</p></details>
+    <details><summary>How much does it cost?</summary><p>The first consultation is free. After that, it depends on what was cited, the repair needed and how soon it&#x27;s due. City penalties, contractor work and our fee are separate, and we&#x27;ll show you each one.</p></details>
+    <details><summary>Can you guarantee a dismissal?</summary><p>No. The agencies and OATH make those decisions. We can make sure the condition is corrected and the paperwork is complete.</p></details>
+    <details><summary>How do I reach you?</summary><p>Call (516) 226-0483, email daniel@goldcoastcomp.com or send the form below. We&#x27;re open 24 hours.</p></details>
   </div>
 </section>
 
@@ -649,7 +676,11 @@
     <a href="#about">About</a>
     <a href="#services">Services</a>
     <a href="/fdny-violation-removal/">FDNY Violations</a>
+    <a href="/dob-violation-removal/">DOB Violations</a>
+    <a href="/hpd-violation-removal/">HPD Violations</a>
+    <a href="/dsny-summons-help/">DSNY Summonses</a>
     <a href="/commercial-kitchen-compliance/">Commercial Kitchens</a>
+    <a href="#faq">FAQ</a>
     <a href="#contact">Contact</a>
   </div>
 </footer>
